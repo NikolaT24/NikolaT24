@@ -34,9 +34,14 @@ for limit in [0, 1500, 4000, len(y)]:
 notebook.cells.append(nbformat.v4.new_code_cell(checks))
 NotebookClient(notebook, timeout=120, kernel_name="python3").execute()
 
+# Both résumé links point to the portfolio so a second PDF cannot drift.
+profile = (ROOT / "README.md").read_text(encoding="utf-8")
+for label, route in (("Résumé", "/resume/"), ("Lebenslauf", "/de/resume/")):
+    assert profile.count(f"[{label}](https://nikolatopalov.com{route})") == 1
+
 for filename in ("paper-trail.svg", "review-budget.svg"):
     graphic = ElementTree.parse(ROOT / "assets" / filename)
     assert graphic.find("{*}desc").text
-    assert (ROOT / "README.md").read_text().count("assets/" + filename) == 1
+    assert profile.count("assets/" + filename) == 1
 
-print("Verified notebook, cutoff results, 20 slider combinations and both diagrams.")
+print("Verified notebook, cutoff results, 20 slider combinations, both diagrams and résumé links.")
