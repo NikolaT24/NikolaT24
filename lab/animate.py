@@ -57,7 +57,8 @@ def retail(rows):
     order = [*range(3, 10), *range(8, 0, -1), 0, 1, 2]
     duration = f'{1.6 * len(order):.1f}s'
     path = ';'.join(f'{xs[i]} 0' for i in order)
-    art.append(f'''<g class="motion">
+    art.append(f'''<rect class="still" x="{xs[3]-35}" y="68" width="70" height="247" rx="12" fill="#E8E4DA"/>
+<g class="motion">
  <rect x="-35" y="68" width="70" height="247" rx="12" fill="#E8E4DA" transform="translate({xs[3]} 0)">
   <animateTransform attributeName="transform" type="translate" dur="{duration}"
    calcMode="discrete" repeatCount="indefinite" values="{path}"/>

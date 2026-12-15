@@ -20,6 +20,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Create dist as the runner user before the snake container writes into it.
+      - name: Test and render the retail and Bézier charts
+        run: |
+          python3 lab/test_animate.py
+          python3 lab/animate.py dist
+
       - name: Generate snake
         uses: Platane/snk@v3
         with:
@@ -27,11 +33,6 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Test and render the retail and Bézier charts
-        run: |
-          python3 lab/test_animate.py
-          python3 lab/animate.py dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
