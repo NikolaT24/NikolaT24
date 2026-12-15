@@ -8,12 +8,14 @@ I’m a software engineering student at Sofia University. I build document retri
 
 | Project | Engineering question | Try it |
 | --- | --- | --- |
-| [Paper Trail](https://nikolatopalov.com/work/paper-trail/) · TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
+| [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
 | [Eventy](https://github.com/NikolaT24/Eventy_OOP_Practicum) · C++23 | Can a failed group booking leave every seat unchanged? | [Request A1 and C3](https://nikolatopalov.com/work/eventy/#demo) |
 | [Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project) · Java 17 | Can moving one point double the area of a convex hull? | [Move the fourth point](https://nikolatopalov.com/work/geometry-engine/#hull-example) |
 | [Data Mining](https://github.com/NikolaT24/Data-Mining) · Python | How does the classification threshold change what a team can review? | [Run the notebook](https://colab.research.google.com/github/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) |
 
 ## Paper Trail · Which delivery can you confirm?
+
+[Explore the case](https://nikolatopalov.com/work/paper-trail/) · [Browse the code](https://github.com/NikolaT24/Paper-Trail) · [Run it locally](https://github.com/NikolaT24/Paper-Trail#run-locally)
 
 A supplier says all 14 units arrived. At **10:00 UTC**, how many units can the warehouse confirm for **PO-1042**? Open an answer below, or select the diagram to inspect the records.
 
@@ -49,7 +51,7 @@ Both methods passed [12/12 regression cases](https://nikolatopalov.com/work/pape
 
 The local version also supports an optional language model. Its selection must match the required document IDs and quote the retrieved passages exactly. The retrieval tests run independently of the model.
 
-[Compare the searches](https://nikolatopalov.com/work/paper-trail/#translation) · [Test a citation](https://nikolatopalov.com/work/paper-trail/#citation-check) · [Download the source](https://nikolatopalov.com/downloads/paper-trail.zip)
+[Compare the searches](https://nikolatopalov.com/work/paper-trail/#translation) · [Test a citation](https://nikolatopalov.com/work/paper-trail/#citation-check) · [Read the evaluation code](https://github.com/NikolaT24/Paper-Trail/blob/main/src/evidence/evaluation.ts)
 
 </details>
 
