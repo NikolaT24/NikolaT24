@@ -36,7 +36,9 @@ Exactly. At **11:15**, the warehouse signs **GR-118** for **PO-1042**. It record
 <details>
 <summary>How I tested retrieval and citations</summary>
 
-I combined keyword search with a small English–German dictionary of procurement concepts. I checked both the finding and its supporting document IDs. On **12 synthetic cases** drawn from one six-record file, hybrid retrieval passed **12/12** and keywords alone passed **8/12**.
+“Were the two extra units delivered?” never mentions the invoice. I expanded English and German delivery questions with terms like *invoice* and *signed receipt* so both records can surface. Keyword search ranks word matches. Hybrid search also compares procurement concepts.
+
+Both methods passed **[12/12 synthetic tests](https://nikolatopalov.com/work/paper-trail/#pt-eval-title)** on the same six records. In five cases, they returned the correct finding and cited both required documents. In the other seven, they explained why the evidence was insufficient and cited nothing.
 
 The browser demo is deterministic. The local version also supports an optional language model. Its answers have to cite retrieved records and quote text that actually appears in them.
 
