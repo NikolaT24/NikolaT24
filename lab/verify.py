@@ -6,6 +6,8 @@ from xml.etree import ElementTree
 import nbformat
 from nbclient import NotebookClient
 
+from animate import charts
+
 ROOT = Path(__file__).resolve().parents[1]
 notebook = nbformat.read(ROOT / "lab/review-budget.ipynb", as_version=4)
 nbformat.validate(notebook)
@@ -44,4 +46,9 @@ for filename in ("paper-trail.svg", "review-budget.svg"):
     assert graphic.find("{*}desc").text
     assert profile.count("assets/" + filename) == 1
 
-print("Verified notebook, cutoff results, 20 slider combinations, both diagrams and résumé links.")
+# Check the README against the exact names rendered by the publishing job.
+output = "https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/"
+for filename in (*charts(), "github-contribution-grid-snake.svg", "github-contribution-grid-snake-dark.svg"):
+    assert profile.count(output + filename) == 1, filename
+
+print("Verified notebook, cutoffs, 20 slider combinations, diagrams, animations and résumé links.")

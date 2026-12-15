@@ -1,14 +1,18 @@
 # Nikola Topalov
 
-I study software engineering at Sofia University. I build search tools that show which records support an answer, and test how well predictive models work when a team can review only a fraction of the results.
+I study software engineering at Sofia University. I build search tools that cite their sources and test how predictions hold up when a team has limited time to act on them.
 
 [Portfolio](https://nikolatopalov.com/) · [Résumé](https://nikolatopalov.com/resume/) · [Lebenslauf](https://nikolatopalov.com/de/resume/) · [LinkedIn](https://www.linkedin.com/in/nikola-topalov/) · [Email](mailto:nikolatopalov10@gmail.com)
 
-## Two experiments you can reproduce
+## When does the simpler ranking win?
 
-**Which award belongs to this tender?** I indexed 18,760 UK procurement descriptions. On 7,665 held-out titles, reranking the top 20 BM25 results with gradient boosting raised first-place accuracy from 61.04% to 62.44%. It corrected 126 mistakes and introduced 19. [Inspect a win and a miss](https://nikolatopalov.com/work/paper-trail/#contracts) · [Reproduce the benchmark](https://github.com/NikolaT24/Paper-Trail/tree/main/benchmark)
+A retailer can contact **511 of 2,559 customers**. Who should make the list? I used 541,909 invoice lines from UCI Online Retail to predict repeat purchases within 30 days. Gradient boosting ranked buyers best overall by ROC AUC (0.705). At 511 contacts, though, sorting by invoice count found **396** repeat buyers, compared with **375** for boosting.
 
-**Who would you put on a list of 511 customers?** I used 541,909 lines from UCI Online Retail to forecast repeat purchases. Gradient boosting ranked buyers best overall by ROC AUC (0.705). For a list of 511, sorting by invoice count found **396 returning buyers** against the model’s **375**. [Change the budget](https://nikolatopalov.com/work/data-mining/#case-evidence) · [Review the time split](https://github.com/NikolaT24/Data-Mining/tree/main/repurchase)
+At **895 contacts**, boosting wins **591 to 580**. Each bar shows how many more repeat buyers one method found than the other.
+
+[![Extra repeat buyers found by boosting versus purchase frequency across ten list sizes. Frequency leads by 21 at 511 customers. Boosting leads by 11 at 895.](https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/repeat-buyers.svg)](https://nikolatopalov.com/work/data-mining/#case-evidence)
+
+[Change the list size](https://nikolatopalov.com/work/data-mining/#case-evidence) · [Inspect all ten results](https://github.com/NikolaT24/Data-Mining/blob/d519a4a23eb0ecb290f69d93d8f8a02058c7f1b7/repurchase/results.json) · [Reproduce the forecast](https://github.com/NikolaT24/Data-Mining/tree/main/repurchase)
 
 ## Try a project
 
@@ -20,7 +24,13 @@ I study software engineering at Sofia University. I build search tools that show
 | [Data Mining](https://github.com/NikolaT24/Data-Mining) · Python | How does the classification threshold change what a team can review? | [Run the notebook](https://colab.research.google.com/github/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) |
 | [Greeting Cards](https://github.com/NikolaT24/Greeting-Cards-WEB) · PHP, JavaScript | Can a saved design restore every sticker in the same position? | [Try the sample card](https://github.com/NikolaT24/Greeting-Cards-WEB#try-a-card) |
 
-## Paper Trail · Which delivery can you confirm?
+## Paper Trail · Which award belongs to this tender?
+
+I indexed 18,760 UK public procurement descriptions and trained a model to reorder the top 20 BM25 results. Across 7,665 held-out tender titles, it fixed 126 first-place errors and introduced 19. That put the right award first **107 more times**, raising accuracy from 61.04% to 62.44%.
+
+[Inspect a win and a miss](https://nikolatopalov.com/work/paper-trail/#contracts) · [Reproduce the benchmark](https://github.com/NikolaT24/Paper-Trail/tree/main/benchmark)
+
+### Can you confirm the delivery?
 
 [Explore the case](https://nikolatopalov.com/work/paper-trail/) · [Browse the code](https://github.com/NikolaT24/Paper-Trail) · [Run it locally](https://github.com/NikolaT24/Paper-Trail#run-locally)
 
@@ -79,22 +89,51 @@ A ranked queue fixes the workload. Its yield depends on the data. The 6,000 held
 
 [Adjust the review limit in Colab](https://colab.research.google.com/github/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) · [Read the notebook](https://github.com/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) · [Reproduce the baseline](https://github.com/NikolaT24/Data-Mining#reproduce-the-benchmark)
 
-## Geometry and teaching
+## Geometry · How do straight lines draw a curve?
 
-I’ve taught projective geometry at Sofia University and write and review articles for *Mathematics Plus*. These projects turn constructions into experiments you can change and repeat.
+I taught projective geometry at Sofia University. Today I write and review articles for *Mathematics Plus*. Here’s a construction you can try with a ruler.
 
-[Bézier subdivision](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer) · [Fractal drawings](https://github.com/NikolaT24/Fractals) · [Projective geometry](https://github.com/NikolaT24/Geometry) · [Plane geometry calculator](https://github.com/NikolaT24/Geometry-Tool-Project)
+Connect four points in order. Mark the same fraction of the way along each segment, then connect the three marks. Repeat until one point remains. Vary that fraction from zero to one and the point traces a cubic Bézier curve.
+
+[![Three blue points on the control polygon become two mint points. The gold point between them traces the cubic Bézier curve.](https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/bezier.svg)](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer#trace-the-cubic)
+
+<details>
+<summary><strong>Move one interior control point 80 pixels right. How far does the gold point move at t = ½?</strong></summary>
+
+**30 pixels right.** At the midpoint of the parameter range, the four control points carry weights of ⅛, ⅜, ⅜ and ⅛. Either interior point contributes ⅜ of its displacement. Moving an endpoint by the same amount shifts the gold point by just 10 pixels.
+
+[Check the calculation](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer#check-the-calculation) · [Read the animation code](https://github.com/NikolaT24/NikolaT24/blob/main/lab/animate.py)
+
+</details>
+
+[Try Bézier subdivision](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer) · [Fractal drawings](https://github.com/NikolaT24/Fractals) · [Projective geometry](https://github.com/NikolaT24/Geometry) · [Plane geometry calculator](https://github.com/NikolaT24/Geometry-Tool-Project)
 
 ## Industry experience
 
 During my SAP Business Network support internship at SAP Labs Bulgaria, I worked with cXML documents and Jira and became familiar with SAP Joule.
 
-<details>
-<summary>Contribution history</summary>
+## Contribution history
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/github-contribution-grid-snake-dark.svg">
   <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/github-contribution-grid-snake.svg">
 </picture>
+
+<details>
+<summary>How the animations are built and tested</summary>
+
+[GitHub Actions](https://github.com/NikolaT24/NikolaT24/actions/workflows/main.yml) updates the snake from my contribution history daily and on pushes to `main`. The same workflow renders the two experiments from fixed inputs so you can reproduce them.
+
+- [Retail chart](https://github.com/NikolaT24/NikolaT24/blob/main/lab/retail.csv) · The ten list sizes and buyer counts come from the held-out test period in the [retail experiment](https://github.com/NikolaT24/Data-Mining/tree/d519a4a23eb0ecb290f69d93d8f8a02058c7f1b7/repurchase).
+- [Bézier construction](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer/blob/5b36223dbc700abb995182b592b7f8097a345e1d/bezier-subdivision.html) · The animation uses the editor’s four control points. The tests compare all 121 frames with the Bernstein polynomial.
+
+Rebuild both charts from the [profile repository](https://github.com/NikolaT24/NikolaT24) with Python 3 and the standard library.
+
+```sh
+python3 lab/test_animate.py
+python3 lab/animate.py dist
+```
+
+[Animation tests](https://github.com/NikolaT24/NikolaT24/blob/main/lab/test_animate.py) · [Notebook checks](https://github.com/NikolaT24/NikolaT24/actions/workflows/review-budget.yml) · [Generated SVGs](https://github.com/NikolaT24/NikolaT24/tree/output)
 
 </details>
