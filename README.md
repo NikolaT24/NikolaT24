@@ -1,14 +1,20 @@
 # Nikola Topalov
 
-I’m a software engineering student at Sofia University. I build document retrieval tools and geometric algorithms, and I like to show how each result can be checked.
+I’m a software engineering student at Sofia University. I build search tools for procurement records and study how machine learning changes the decisions people make with limited time.
 
 [Portfolio](https://nikolatopalov.com/) · [Résumé](https://nikolatopalov.com/resume/) · [Lebenslauf](https://nikolatopalov.com/de/resume/) · [LinkedIn](https://www.linkedin.com/in/nikola-topalov/) · [Email](mailto:nikolatopalov10@gmail.com)
+
+## Two decisions you can check
+
+**Which award belongs to this tender?** I indexed 18,760 UK procurement descriptions. On 7,665 held-out titles, a gradient-boosted reranker improved first-place matches from 61.04% to 62.44%. It corrected 126 mistakes and introduced 19. [Inspect a win and a miss](https://nikolatopalov.com/work/paper-trail/#contracts) · [Reproduce the benchmark](https://github.com/NikolaT24/Paper-Trail/tree/main/benchmark)
+
+**Who would you put on a list of 511 customers?** I used 541,909 lines from UCI Online Retail to forecast repeat purchases. Gradient boosting led on ROC AUC, but sorting by invoice count found 21 more returning buyers at this budget. [Change the budget](https://nikolatopalov.com/work/data-mining/#case-evidence) · [Review the time split](https://github.com/NikolaT24/Data-Mining/tree/main/repurchase)
 
 ## Selected projects
 
 | Project | Engineering question | Try it |
 | --- | --- | --- |
-| [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
+| [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · Python, TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
 | [Eventy](https://github.com/NikolaT24/Eventy_OOP_Practicum) · C++23 | Can a failed group booking leave every seat unchanged? | [Request A1 and C3](https://nikolatopalov.com/work/eventy/#demo) |
 | [Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project) · Java 17 | Can moving one point double the area of a convex hull? | [Move the fourth point](https://nikolatopalov.com/work/geometry-engine/#hull-example) |
 | [Data Mining](https://github.com/NikolaT24/Data-Mining) · Python | How does the classification threshold change what a team can review? | [Run the notebook](https://colab.research.google.com/github/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) |
@@ -55,7 +61,7 @@ The local version also supports an optional language model. Its selection must m
 
 </details>
 
-## Data Mining · A limit of 4,000 reviews
+## Classification lab · A limit of 4,000 reviews
 
 I scored **24,000 synthetic cases** with logistic regression using out-of-fold predictions from five folds. A review team can examine 4,000 cases. Which of the three cutoffs catches the most positives within that limit?
 
