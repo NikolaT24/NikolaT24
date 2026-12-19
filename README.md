@@ -18,7 +18,7 @@ At **895 contacts**, boosting wins **591 to 580**. Each bar shows how many more 
 
 | Project | Engineering question | Try it |
 | --- | --- | --- |
-| [Keyframe](https://github.com/NikolaT24/nikola-topalov-portfolio/tree/main/src/keyframe) · Docker, Kubernetes, TypeScript | Every pod has the new file. Why can a fresh login still fail? | [Replay the rotation](https://nikolatopalov.com/work/keyframe/) · [Cluster evidence](https://github.com/NikolaT24/nikola-topalov-portfolio/tree/main/src/keyframe/lab) |
+| [Keyframe](https://github.com/NikolaT24/Keyframe) · Docker, Kubernetes, TypeScript | Every pod has the new file. Why can a fresh login still fail? | [Replay the rotation](https://nikolatopalov.com/work/keyframe/) · [Cluster evidence](https://github.com/NikolaT24/Keyframe/tree/main/lab) |
 | [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · Python, TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
 | [Eventy](https://github.com/NikolaT24/Eventy_OOP_Practicum) · C++23 | Can a failed group booking leave every seat unchanged? | [Request A1 and C3](https://nikolatopalov.com/work/eventy/#demo) |
 | [Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project) · Java 17 | Can moving one point double the area of a convex hull? | [Move the fourth point](https://nikolatopalov.com/work/geometry-engine/#hull-example) |
