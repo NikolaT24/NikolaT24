@@ -1,6 +1,6 @@
 # Nikola Topalov
 
-I study software engineering at Sofia University. I build search tools that cite their sources and test how predictions hold up when a team has limited time to act on them.
+I study software engineering at Sofia University. I build tools that let you question a result, from the document behind a search hit to the order of requests across two Kubernetes pods.
 
 [Portfolio](https://nikolatopalov.com/) · [Résumé](https://nikolatopalov.com/resume/) · [Lebenslauf](https://nikolatopalov.com/de/resume/) · [LinkedIn](https://www.linkedin.com/in/nikola-topalov/) · [Email](mailto:nikolatopalov10@gmail.com)
 
@@ -18,6 +18,7 @@ At **895 contacts**, boosting wins **591 to 580**. Each bar shows how many more 
 
 | Project | Engineering question | Try it |
 | --- | --- | --- |
+| [Parallax](https://github.com/NikolaT24/Parallax) · TypeScript, Docker, Kubernetes | A star appears and then disappears. Can both reads be right? | [Move one read](https://nikolatopalov.com/work/parallax/#experiment) · [Cluster trace](https://github.com/NikolaT24/Parallax/actions/runs/50446168020/job/155653628052) |
 | [Keyframe](https://github.com/NikolaT24/Keyframe) · Docker, Kubernetes, TypeScript | Every pod has the new file. Why can a fresh login still fail? | [Replay the rotation](https://nikolatopalov.com/work/keyframe/) · [Cluster evidence](https://github.com/NikolaT24/Keyframe/tree/main/lab) |
 | [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · Python, TypeScript, SQLite | When should an invoice search withdraw an answer? | [Remove the receipt](https://nikolatopalov.com/work/paper-trail/?compare=delivery-after&replay=en-hybrid-withheld#demo) |
 | [Eventy](https://github.com/NikolaT24/Eventy_OOP_Practicum) · C++23 | Can a failed group booking leave every seat unchanged? | [Request A1 and C3](https://nikolatopalov.com/work/eventy/#demo) |
