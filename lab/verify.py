@@ -1,5 +1,7 @@
 """Rebuild the profile's example and check the cutoffs, labels and widget endpoints."""
 
+import subprocess
+import sys
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -9,6 +11,8 @@ from nbclient import NotebookClient
 from animate import charts
 
 ROOT = Path(__file__).resolve().parents[1]
+subprocess.run([sys.executable, ROOT / "lab/test_badges.py"], check=True)
+
 notebook = nbformat.read(ROOT / "lab/review-budget.ipynb", as_version=4)
 nbformat.validate(notebook)
 
