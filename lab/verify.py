@@ -41,6 +41,13 @@ profile = (ROOT / "README.md").read_text(encoding="utf-8")
 for label, route in (("Résumé", "/resume/"), ("Lebenslauf", "/de/resume/")):
     assert profile.count(f"[{label}](https://nikolatopalov.com{route})") == 1
 
+# Keep the demo and the explanation of its scores in the same project row.
+mirror = "https://github.com/NikolaT24/AccentMirror"
+rows = [line for line in profile.splitlines() if line.startswith(f"| [AccentMirror]({mirror})")]
+assert len(rows) == 1
+assert "(https://nikolatopalov.com/accentmirror/#studio)" in rows[0]
+assert f"({mirror}#reading-the-percentages)" in rows[0]
+
 for filename in ("paper-trail.svg", "review-budget.svg"):
     graphic = ElementTree.parse(ROOT / "assets" / filename)
     assert graphic.find("{*}desc").text
@@ -51,4 +58,4 @@ output = "https://raw.githubusercontent.com/NikolaT24/NikolaT24/output/"
 for filename in (*charts(), "github-contribution-grid-snake.svg", "github-contribution-grid-snake-dark.svg"):
     assert profile.count(output + filename) == 1, filename
 
-print("Verified notebook, cutoffs, 20 slider combinations, diagrams, animations and résumé links.")
+print("Verified notebook, cutoffs, 20 slider combinations, diagrams, animations, résumé links and AccentMirror links.")
