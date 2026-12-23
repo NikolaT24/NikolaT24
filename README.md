@@ -27,6 +27,34 @@ At **895 contacts**, boosting wins **591 to 580**. Each bar shows how many more 
 | [Data Mining](https://github.com/NikolaT24/Data-Mining) · Python | How does the classification threshold change what a team can review? | [Run the notebook](https://colab.research.google.com/github/NikolaT24/NikolaT24/blob/main/lab/review-budget.ipynb) |
 | [Greeting Cards](https://github.com/NikolaT24/Greeting-Cards-WEB) · PHP, JavaScript | Can a saved design restore every sticker in the same position? | [Try the sample card](https://github.com/NikolaT24/Greeting-Cards-WEB#try-a-card) |
 
+<details>
+<summary>Build and test status by project</summary>
+
+Click a badge to inspect its workflow. A passing run can belong to an earlier commit. My [badge checker](https://github.com/NikolaT24/NikolaT24/blob/main/lab/badges.md) uses the GitHub API to match each run to the current commit on `main`.
+
+| Project | Push checks on `main` |
+| --- | --- |
+| **[AccentMirror](https://github.com/NikolaT24/AccentMirror)** | [![AccentMirror • Studio checks](https://github.com/NikolaT24/AccentMirror/actions/workflows/checks.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/AccentMirror/actions/workflows/checks.yml) |
+| **[Parallax](https://github.com/NikolaT24/Parallax)** | [![Parallax • Check Parallax](https://github.com/NikolaT24/Parallax/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Parallax/actions/workflows/ci.yml) |
+| **[Keyframe](https://github.com/NikolaT24/Keyframe)** | [![Keyframe • Keyframe cluster experiment](https://github.com/NikolaT24/Keyframe/actions/workflows/keyframe.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Keyframe/actions/workflows/keyframe.yml) |
+| **[Paper Trail](https://github.com/NikolaT24/Paper-Trail)** | [![Paper Trail • Verify Paper Trail](https://github.com/NikolaT24/Paper-Trail/actions/workflows/test.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Paper-Trail/actions/workflows/test.yml) |
+| **[Paper Trail](https://github.com/NikolaT24/Paper-Trail)** | [![Paper Trail • Check procurement retrieval](https://github.com/NikolaT24/Paper-Trail/actions/workflows/retrieval.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Paper-Trail/actions/workflows/retrieval.yml) |
+| **[Greeting Cards](https://github.com/NikolaT24/Greeting-Cards-WEB)** | [![Greeting Cards • Verify greeting cards](https://github.com/NikolaT24/Greeting-Cards-WEB/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Greeting-Cards-WEB/actions/workflows/verify.yml) |
+| **[LayerChain](https://github.com/NikolaT24/Computer-Networks)** | [![LayerChain • Test packet round trips](https://github.com/NikolaT24/Computer-Networks/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Computer-Networks/actions/workflows/verify.yml) |
+| **[Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project)** | [![Geometry Lab • Verify Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Geometry-Java-Project/actions/workflows/verify.yml) |
+| **[Projective geometry](https://github.com/NikolaT24/Geometry)** | [![Projective geometry • Check projection, inversion and quaternion tools](https://github.com/NikolaT24/Geometry/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Geometry/actions/workflows/verify.yml) |
+| **[Plane geometry](https://github.com/NikolaT24/Geometry-Tool-Project)** | [![Plane geometry • Check the geometry calculator](https://github.com/NikolaT24/Geometry-Tool-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Geometry-Tool-Project/actions/workflows/verify.yml) |
+| **[Bézier subdivision](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer)** | [![Bézier subdivision • Check canvas interactions](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Interactive-Bezier-Curve-Visualizer/actions/workflows/verify.yml) |
+| **[Fractals](https://github.com/NikolaT24/Fractals)** | [![Fractals • Check canvas interactions](https://github.com/NikolaT24/Fractals/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Fractals/actions/workflows/verify.yml) |
+| **[Cauchy problem](https://github.com/NikolaT24/Differential-Equations-Project)** | [![Cauchy problem • Compare ode45 with the exact solution](https://github.com/NikolaT24/Differential-Equations-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Differential-Equations-Project/actions/workflows/verify.yml) |
+| **[LaTeX experiments](https://github.com/NikolaT24/TeX-Projects)** | [![LaTeX experiments • Build both LaTeX examples](https://github.com/NikolaT24/TeX-Projects/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/TeX-Projects/actions/workflows/verify.yml) |
+| **[Attendance sheet](https://github.com/NikolaT24/Attendance-List)** | [![Attendance sheet • Build the attendance sheet](https://github.com/NikolaT24/Attendance-List/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Attendance-List/actions/workflows/verify.yml) |
+| **[Portfolio](https://github.com/NikolaT24/nikola-topalov-portfolio)** | [![Portfolio • Check portfolio](https://github.com/NikolaT24/nikola-topalov-portfolio/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/nikola-topalov-portfolio/actions/workflows/ci.yml) |
+| **[Profile](https://github.com/NikolaT24/NikolaT24)** | [![Profile • Verify profile experiments](https://github.com/NikolaT24/NikolaT24/actions/workflows/review-budget.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/NikolaT24/actions/workflows/review-budget.yml) |
+| **[Profile](https://github.com/NikolaT24/NikolaT24)** | [![Profile • generate animation](https://github.com/NikolaT24/NikolaT24/actions/workflows/main.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/NikolaT24/actions/workflows/main.yml) |
+
+</details>
+
 ## Paper Trail · Which award belongs to this tender?
 
 I indexed 18,760 UK public procurement descriptions and trained a model to reorder the top 20 BM25 results. Across 7,665 held-out tender titles, it fixed 126 first-place errors and introduced 19. That put the right award first **107 more times**, raising accuracy from 61.04% to 62.44%.
