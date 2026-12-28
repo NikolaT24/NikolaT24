@@ -1,5 +1,7 @@
 # Nikola Topalov
 
+[![GitHub Pro](assets/github-pro.svg)](https://docs.github.com/en/get-started/learning-about-github/githubs-plans#github-pro) [![Developer Program Member](assets/developer-program.svg)](https://docs.github.com/en/integrations/concepts/github-developer-program)
+
 I study software engineering at Sofia University. I build tools that let you question a result, from the document behind a search hit to the order of requests across two Kubernetes pods.
 
 [Portfolio](https://nikolatopalov.com/) · [Résumé](https://nikolatopalov.com/resume/) · [Lebenslauf](https://nikolatopalov.com/de/resume/) · [LinkedIn](https://www.linkedin.com/in/nikola-topalov/) · [Email](mailto:nikolatopalov10@gmail.com)
