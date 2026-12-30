@@ -6,6 +6,8 @@ To check badges in another repository, use [Workflow Badge Check](https://github
 
 ## Run the check
 
+The [profile audit](https://github.com/NikolaT24/NikolaT24/actions/workflows/check-badges.yml) runs [Workflow Badge Check v1.0.0](https://github.com/NikolaT24/workflow-badge-check/releases/tag/v1.0.0) every Monday at 06:17 UTC and on demand. Open a run’s summary for the sampled commits and the matching push runs. A pending check can fail an audit while a build is still in progress. Run the audit again once the build finishes.
+
 From the repository root, use Python 3.10 or later. No token, packages or account access are required. The first command checks one public project. The second checks every linked workflow in the [profile](../README.md).
 
 ```sh

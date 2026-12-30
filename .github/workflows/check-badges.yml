@@ -1,5 +1,9 @@
 name: Check profile badges
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+
 permissions:
   contents: read
   actions: read
@@ -12,6 +16,6 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - uses: NikolaT24/workflow-badge-check@e0f324f6b466cae64485ff5dbcfae1d80be0ec0e
+      - uses: NikolaT24/workflow-badge-check@e0f324f6b466cae64485ff5dbcfae1d80be0ec0e # v1.0.0
         with:
           token: ${{ github.token }}

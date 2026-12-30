@@ -13,12 +13,26 @@
 | [Parallax](https://github.com/NikolaT24/Parallax) · TypeScript | [Move one read](https://nikolatopalov.com/work/parallax/#experiment) to see when two conflicting replies can both be correct. [Replay both Kubernetes traces](https://github.com/NikolaT24/Parallax#same-recorder-different-routing). |
 | [Paper Trail](https://github.com/NikolaT24/Paper-Trail) · Python | [Compare two search rankings](https://nikolatopalov.com/work/paper-trail/#contracts). On 7,665 UK tenders, reranking fixed 126 wrong first matches and introduced 19 new errors. |
 | [Keyframe](https://github.com/NikolaT24/Keyframe) · Kubernetes | [Rotate a credential](https://nikolatopalov.com/work/keyframe/#experiment). All three pods have the new file. Why does one still fail to sign in? |
+| [Workflow Badge Check](https://github.com/NikolaT24/workflow-badge-check) · GitHub Actions | [Inspect a profile audit](https://github.com/NikolaT24/NikolaT24/actions/workflows/check-badges.yml). A green badge can belong to an older commit. My Action compares the latest push run with the branch head and links to both. |
 | [AccentMirror](https://github.com/NikolaT24/AccentMirror) · Web Audio | [Hear your English intonation in Bulgarian](https://nikolatopalov.com/accentmirror/#studio). Audio stays on your device. [How scoring works](https://github.com/NikolaT24/AccentMirror#reading-the-percentages). |
 | [Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project) · Java 17 | [Add a point to the convex hull](https://nikolatopalov.com/work/geometry-engine/#hull-plot). Can you increase its area without changing the number of vertices? |
 
 [Group bookings in C++](https://nikolatopalov.com/work/eventy/#demo) · [Retail forecasts](https://nikolatopalov.com/work/data-mining/#case-evidence) · [Card editor](https://github.com/NikolaT24/Greeting-Cards-WEB#try-a-card)
 
-**[Workflow Badge Check](https://github.com/NikolaT24/workflow-badge-check)** · A green badge can belong to an older commit. I built a GitHub Action that checks which commit actually passed and links to the run. [See the profile checks](https://github.com/NikolaT24/NikolaT24/actions/workflows/check-badges.yml).
+<details>
+<summary>Run five experiments in GitHub Codespaces</summary>
+
+Choose a project, create a Codespace and run the command in its terminal after setup. These examples fit on a two-core machine. They use your own Codespaces allowance. Stop the workspace when you finish and delete it to release its storage.
+
+| Open in Codespaces | First command | What to look for |
+| --- | --- | --- |
+| [Parallax](https://codespaces.new/NikolaT24/Parallax) | `npm run replay` | Routing one read to the primary changes the minimum cost from 1 to 0. |
+| [Paper Trail](https://codespaces.new/NikolaT24/Paper-Trail) | `npm run demo` | Withholding the signed receipt makes the investigator withdraw its answer. |
+| [Keyframe](https://codespaces.new/NikolaT24/Keyframe) | `node cli.mjs poll 4` | Look for two schedules with the same file delivery and different login outcomes. |
+| [Workflow Badge Check](https://codespaces.new/NikolaT24/workflow-badge-check) | `python3 demo.py` | A synthetic push skips the build. The branch moves while the passing run stays put. |
+| [Geometry Lab](https://codespaces.new/NikolaT24/Geometry-Java-Project) | `java -jar target/geometry-lab-1.0.0.jar` | Check the area and centroid of the five-point hull. |
+
+</details>
 
 ## Experiments
 
@@ -140,6 +154,8 @@ Click a badge to inspect its workflow. A passing run can belong to an earlier co
 | **[Keyframe](https://github.com/NikolaT24/Keyframe)** | [![Keyframe • Keyframe cluster experiment](https://github.com/NikolaT24/Keyframe/actions/workflows/keyframe.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Keyframe/actions/workflows/keyframe.yml) |
 | **[Paper Trail](https://github.com/NikolaT24/Paper-Trail)** | [![Paper Trail • Verify Paper Trail](https://github.com/NikolaT24/Paper-Trail/actions/workflows/test.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Paper-Trail/actions/workflows/test.yml) |
 | **[Paper Trail](https://github.com/NikolaT24/Paper-Trail)** | [![Paper Trail • Check procurement retrieval](https://github.com/NikolaT24/Paper-Trail/actions/workflows/retrieval.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Paper-Trail/actions/workflows/retrieval.yml) |
+| **[Eventy](https://github.com/NikolaT24/Eventy_OOP_Practicum)** | [![Eventy • Reservations and saved sessions](https://github.com/NikolaT24/Eventy_OOP_Practicum/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Eventy_OOP_Practicum/actions/workflows/verify.yml) |
+| **[Data Mining](https://github.com/NikolaT24/Data-Mining)** | [![Data Mining • Exercises and forecasting baseline](https://github.com/NikolaT24/Data-Mining/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Data-Mining/actions/workflows/verify.yml) |
 | **[Greeting Cards](https://github.com/NikolaT24/Greeting-Cards-WEB)** | [![Greeting Cards • Verify greeting cards](https://github.com/NikolaT24/Greeting-Cards-WEB/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Greeting-Cards-WEB/actions/workflows/verify.yml) |
 | **[LayerChain](https://github.com/NikolaT24/Computer-Networks)** | [![LayerChain • Test packet round trips](https://github.com/NikolaT24/Computer-Networks/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Computer-Networks/actions/workflows/verify.yml) |
 | **[Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project)** | [![Geometry Lab • Verify Geometry Lab](https://github.com/NikolaT24/Geometry-Java-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/NikolaT24/Geometry-Java-Project/actions/workflows/verify.yml) |
