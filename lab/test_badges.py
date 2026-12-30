@@ -53,6 +53,7 @@ class ProfileTests(unittest.TestCase):
         manifest = check_badges.PROFILE.read_text(encoding="utf-8")
         projects = check_badges.workflows(manifest)
         self.assertIn("checks.yml", projects["NikolaT24/AccentMirror"])
+        self.assertIn("ci.yml", projects["NikolaT24/workflow-badge-check"])
         self.assertIn("review-budget.yml", projects["NikolaT24/NikolaT24"])
         mismatch = manifest.replace("checks.yml/badge.svg", "wrong.yml/badge.svg", 1)
         with self.assertRaises(ValueError):

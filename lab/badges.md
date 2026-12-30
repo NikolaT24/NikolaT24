@@ -2,6 +2,8 @@
 
 A green badge can still describe yesterday’s build while today’s change waits in the queue. The [badge checker](check_badges.py) compares the commit on `main` with the commit each workflow actually tested. Each result links to the relevant GitHub Actions run.
 
+To check badges in another repository, use [Workflow Badge Check](https://github.com/NikolaT24/workflow-badge-check). The standalone Action supports different default branches and reports results in the job summary. The script below checks this profile’s links to push runs on `main`.
+
 ## Run the check
 
 From the repository root, use Python 3.10 or later. No token, packages or account access are required. The first command checks one public project. The second checks every linked workflow in the [profile](../README.md).
